@@ -26,7 +26,13 @@ Point at another device on your local network:
 ```bash
 python3 bench.py --host http://192.168.1.50:11434
 ```
+# Benchmark Results
 
+| Device | RAM | Model | Tokens/sec |
+|----------|------|----------|------------|
+| Raspberry Pi 4 | 4GB | TinyLlama 1.1B | TBD |
+| Raspberry Pi 5 | 8GB | Gemma 2B | TBD |
+| Jetson Nano | 4GB | TinyLlama 1.1B | TBD |
 ## What It Measures
 
 Each model is evaluated across three fixed prompts (`temperature=0.1`, `num_predict=128`):
